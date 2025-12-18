@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de beleza Espaço Bella</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo">
+                <img src="imagens/LOGO.png" alt="Espaço Bella logo">
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li> 
+                    <li><a href="sobrenos.html">Sobre Nós</a></li>
+                    <li><a href="contato.html" class="ativo">Contato</a></li>
+                    <li><a href="">Agendamento</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="section section-contato">
+            <div class="contato-container">
+                <h2>FALE CONOSCO</h2>
+                <p>Preencha os campos abaixo para tirar dúvidas ou solicitar informações.</p>
+                <form class="form-contato">
+                    <div class="form-grupo">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="sobrenome">Sobrenome:</label>
+                        <input type="text" id="sobrenome" name="sobrenome">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="email">E-mail:</label>
+                        <input type="text" id="email" name="email">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="telefone">Telefone / WhatsApp:</label>
+                        <input type="text" id="telefone" name="telefone">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="assunto">Assunto:</label>
+                        <input type="text" id="assunto" name="assunto">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn-enviar">ENVIAR MENSAGEM</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2025 Espaço Bella - Todos os direitos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>
